@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan nauki IT Support</title>
+<meta name="claude:search" content="Plan nauki do odhaczania dla osoby przechodzącej do IT support w Szwajcarii. Cztery etapy zadań z paskami postępu, zestawienie najczęściej wymaganych umiejętności z 13 ogłoszeń o pracę i lista tych ogłoszeń. Wygląda jak techniczna karta katalogowa: kobaltowy pasek tytułu, gęsta siatka paneli. Inaczej: roadmapa kariery, checklista nauki, plan przebranżowienia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0b0f,#e8ebf7);--soft:light-dark(#4a4f63,#a3aac4);--zone:light-dark(#eef2ff,#131a33);--line:light-dark(#d5dcf5,#26305a);--co:#1240e0;--co2:light-dark(#1240e0,#7d9bff);--done:light-dark(#8a90a6,#646c8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--co);color:#fff;padding-block:clamp(22px,3.5vw,44px)}
+header h1{font-size:clamp(32px,5vw,52px);font-weight:700}
+header p{margin:10px 0 0;max-width:62ch;color:#dfe6ff}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.total{text-align:right}
+.total .big{font-size:clamp(44px,7vw,72px);font-weight:700}
+.total small{display:block;color:#dfe6ff;font-size:14px}
+.tbar{grid-column:1/-1;height:10px;background:rgba(255,255,255,.25);border-radius:5px;overflow:hidden}
+.tbar i{display:block;height:100%;background:#fff;width:0;transition:width .3s}
+nav.scroll{display:flex;gap:8px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav a{color:var(--co2);text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;background:var(--zone);white-space:nowrap}
+nav a:focus-visible,button:focus-visible,input:focus-visible+span{outline:3px solid var(--co2);outline-offset:2px}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:20px}
+.stage{background:var(--zone);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.stage header{all:unset;display:block}
+.sh{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.stage h2{font-size:clamp(22px,2.6vw,28px);font-weight:700}
+.when{color:var(--soft);font-size:14px;margin:4px 0 0}
+.cnt{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;color:var(--co2)}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:12px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--co2);width:0;transition:width .3s}
+ul{list-style:none;margin:0;padding:0}
+li{border-top:1px solid var(--line)}
+label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:12px 0;cursor:pointer;min-height:44px}
+input[type=checkbox]{position:absolute;opacity:0;width:1px;height:1px}
+.box{width:26px;height:26px;border:2px solid var(--co2);border-radius:7px;display:grid;place-items:center;margin-top:1px;background:var(--bg)}
+.box svg{width:16px;height:16px;opacity:0}
+input:checked+.box{background:var(--co2)}
+input:checked+.box svg{opacity:1}
+input:focus-visible+.box{outline:3px solid var(--co2);outline-offset:2px}
+.t{font-weight:600}
+.d{display:block;color:var(--soft);font-size:15px;margin-top:2px}
+.d a{color:var(--co2)}
+input:checked~.tx .t{text-decoration:line-through;color:var(--done)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--co2);border:1px solid var(--co2);border-radius:5px;padding:0 6px;margin-left:6px;vertical-align:1px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px 48px}
+h2.sec{font-size:clamp(26px,3.4vw,36px);font-weight:700;margin-bottom:6px}
+.lead{color:var(--soft);margin:0 0 18px;max-width:70ch}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.row .b{height:14px;background:var(--zone);border-radius:3px;overflow:hidden}
+.row .b i{display:block;height:100%;background:var(--co2)}
+.row b{font-family:"Space Grotesk",sans-serif;text-align:right}
+.row.k span{font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft);font-size:14px;border-top:0}
+td a{color:var(--co2)}
+.lv{font-weight:600;white-space:nowrap}
+.lv.s{color:var(--co2)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.tip{background:var(--zone);border-radius:12px;padding:18px}
+.tip h3{font-size:19px;margin-bottom:6px}
+.tip p{margin:0;font-size:15px;color:var(--soft)}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--zone);color:var(--ink);cursor:pointer}
+#undo{display:none}
+@media(max-width:600px){.top{grid-template-columns:1fr}.total{text-align:left}.row{grid-template-columns:minmax(0,1fr) 3em}.row .b{grid-column:1/-1;order:3}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>Plan nauki: IT Support w Szwajcarii</h1>
+    <p>Na podstawie 13 ogłoszeń z jobs.ch (grudzień 2026). Najpierw fundament i świat Microsoftu, równolegle niemiecki, potem pierwsza praca w supporcie, a po niej droga do stanowiska System Engineer.</p>
+  </div>
+  <div class="total"><span class="big" id="pct">0%</span><small id="tot">0 z 0 zadań</small></div>
+  <div class="tbar"><i id="tbar"></i></div>
+</div></header>
+
+<nav class="scroll" aria-label="Sekcje">
+  <a href="#plan">Plan</a><a href="#umiejetnosci">Co się powtarza</a><a href="#ogloszenia">Ogłoszenia</a><a href="#wskazowki">Wskazówki</a>
+</nav>
+
+<section class="band" id="plan"><div class="wrap">
+  <div class="stages" id="stages"></div>
+</div></section>
+
+<section class="band" id="umiejetnosci" style="background:var(--zone)"><div class="wrap grid2">
+  <div>
+    <h2 class="sec">Microsoft, sieci i niemiecki wygrywają</h2>
+    <p class="lead">Ile z 13 ogłoszeń wymaga danej umiejętności (albo wymienia ją jako mile widzianą). Pogrubione to rdzeń, od którego warto zacząć.</p>
+    <div id="skills"></div>
+  </div>
+  <div>
+    <h2 class="sec">5 ofert na start, 8 dla doświadczonych</h2>
+    <p class="lead">Stanowiska „ICT/IT Support Engineer” przyjmują osoby z 1st/2nd level, część także z innej branży. „System Engineer” to zwykle 3–5 lat doświadczenia, czyli cel na drugi krok.</p>
+    <div id="levels"></div>
+  </div>
+</div></section>
+
+<section class="band" id="ogloszenia"><div class="wrap">
+  <h2 class="sec">13 przeanalizowanych ogłoszeń</h2>
+  <p class="lead">Najważniejsze wymagania każdego z nich. Linki prowadzą do jobs.ch.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>#</th><th>Stanowisko i firma</th><th>Miejsce</th><th>Poziom</th><th>Kluczowe wymagania</th></tr></thead><tbody id="ads"></tbody></table></div>
+</div></section>
+
+<section class="band" id="wskazowki" style="background:var(--zone)"><div class="wrap">
+  <h2 class="sec">Jak skrócić drogę</h2>
+  <div class="tips" id="tips" style="margin-top:16px"></div>
+</div></section>
+
+<footer class="band foot"><span id="save">Postęp zapisuje się automatycznie.</span><span><button id="undo" type="button">Cofnij</button> <button id="reset" type="button">Wyczyść wszystkie</button></span></footer>
+
+<script>
+{
+const S=[
+ {id:"e1",n:"Etap 1. Fundament",w:"Miesiące 1–3",it:[
+  ["de1","Niemiecki: sprawdź poziom i ucz się codziennie","Cel na koniec etapu: B1. Wymaga go 12 z 13 ogłoszeń, często jako warunek konieczny.","ciągle"],
+  ["de2","Słownictwo IT po niemiecku","Fiszki: Störung, Benutzerkonto, Berechtigung, Drucker, Netzwerk, Anfrage, Fernwartung, Pikett."],
+  ["it1","Kurs podstaw IT support",'<a href="https://www.coursera.org/professional-certificates/google-it-support">Google IT Support Certificate</a> albo materiały do CompTIA A+.'],
+  ["it2","Windows 10/11 w praktyce","Konta lokalne, ustawienia, drukarki, aktualizacje, menedżer urządzeń, typowe usterki i ich naprawa."],
+  ["it3","Praca na zgłoszeniach (tickety)","Jak opisać problem, priorytety, kiedy eskalować z 1st do 2nd level, jak pisać notatkę z rozwiązania."],
+  ["net1","Podstawy sieci","Adres IP, maska, brama, DNS, DHCP, Wi-Fi, co robi firewall. Darmowe wideo: <a href=\"https://www.professormesser.com\">Professor Messer, Network+</a>."],
+  ["net2","Ćwiczenia z sieci w praktyce","ipconfig, ping, tracert, nslookup; przejrzyj ustawienia domowego routera."],
+  ["lab1","Domowe laboratorium","Włącz Hyper-V (Windows Pro) albo zainstaluj VirtualBox i postaw maszynę z Windows 11."]
+ ]},
+ {id:"e2",n:"Etap 2. Świat Microsoftu",w:"Miesiące 4–6",it:[
+  ["ms1","Certyfikat MS-900","Microsoft 365 Fundamentals, łatwy na rozgrzewkę. Materiały za darmo na Microsoft Learn."],
+  ["ad1","Lab: Windows Server i Active Directory","Domena, użytkownicy, grupy, reset hasła, zasady grup (GPO). 9 z 13 ogłoszeń."],
+  ["ad2","Lab: komputer w domenie, DNS i DHCP","Dołącz Windows 11 do domeny, skonfiguruj DNS i DHCP na serwerze."],
+  ["m365","Lab: Microsoft 365 (wersja próbna)","Entra ID, licencje, Exchange Online (skrzynki, aliasy, skrzynki współdzielone), Teams, SharePoint, OneDrive."],
+  ["intune","Lab: Intune","Zarejestruj komputer, utwórz profil konfiguracji, wdróż aplikację."],
+  ["md102","Certyfikat MD-102 Endpoint Administrator","Najlepiej pokrywa wymagania ofert na start.","klucz"],
+  ["itil","Certyfikat ITIL 4 Foundation","Procesy IT (incydenty, zmiany, SLA). Wymienia go 3 z 13 ogłoszeń."],
+  ["ps1","Pierwsze skrypty PowerShell","Np. zakładanie użytkowników z pliku CSV, raport wyłączonych kont."]
+ ]},
+ {id:"e3",n:"Etap 3. Szukanie pracy",w:"Równolegle od miesiąca 4",it:[
+  ["cv","CV po niemiecku w formacie szwajcarskim","Zdjęcie, świadectwa pracy (Zeugnisse), sekcja „Home-Lab” i certyfikaty."],
+  ["trans","Twoje mocne strony z obecnej pracy","Obsługa klienta, cierpliwość, tłumaczenie trudnych rzeczy prostym językiem: tego chcą wszystkie ogłoszenia."],
+  ["apply","Aplikuj na 1st Level, Helpdesk i ICT Support",'Szukaj słów „Quereinsteiger” i „vergleichbare Ausbildung”. Aplikuj nawet bez 100% dopasowania.'],
+  ["temp","Agencje IT i rollouty","Prace tymczasowe przy wymianie komputerów to częsta furtka do pierwszego doświadczenia."],
+  ["efz","Zawód Informatiker/in EFZ dla dorosłych","Zapytaj w kantonalnym Berufsbildungsamt o kwalifikację dla dorosłych (Art. 32)."],
+  ["de3","Certyfikat niemieckiego B2","telc albo Goethe. Daje mocny argument w CV.","klucz"]
+ ]},
+ {id:"e4",n:"Etap 4. Droga do System Engineer",w:"Po pierwszej pracy, rok 1–3",it:[
+  ["srv","Windows Server głębiej","Role i funkcje, aktualizacje, monitoring."],
+  ["virt","Wirtualizacja","Hyper-V i VMware: 3 z 13 ogłoszeń."],
+  ["bkp","Backup i odtwarzanie","Głównie Veeam: 6 z 13 ogłoszeń."],
+  ["az104","Certyfikat AZ-104 Azure Administrator","Azure pojawia się w 6 z 13 ogłoszeń."],
+  ["ms102","Certyfikat MS-102 albo SC-300","Administracja Microsoft 365 albo tożsamość i bezpieczeństwo."],
+  ["net3","Sieci głębiej","VLAN, firewall, VPN, routing. Poziom CCNA."]
+ ]}
+];
+const SK=[["Rozwiązywanie problemów użytkowników",13,1],["Niemiecki (bardzo dobry)",12,1],["Windows i Windows Server",11,1],["Microsoft 365",10,1],["Dokumentacja",10,1],["Angielski",10,0],["Active Directory / Entra ID",9,1],["Sieci (DNS, DHCP, Wi-Fi, firewall)",8,1],["Bezpieczeństwo IT",7,0],["Azure",6,0],["Backup (Veeam)",6,0],["Exchange Online",5,0],["Intune",4,0],["PowerShell",4,0],["Dyżury (Pikett)",4,0],["ITIL / ITSM",3,0],["Wirtualizacja",3,0],["Prawo jazdy kat. B",2,0]];
+const J="https://www.jobs.ch/de/stellenangebote/?term=it%20support%20engin&jobid=";
+const AD=[
+ ["ICT Support Engineer, SOWACOM","Rotkreuz",1,"Windows, M365, AD, podstawy sieci; prawo jazdy B; „aplikuj mimo braków”","c7000020-cdeb-4c81-b259-663806d69f19"],
+ ["IT Support & System Engineer, Alpian","Genewa",0,"4+ lata; Entra, Intune, Exchange Online, Defender, PowerShell, Azure; angielski","36496652-7ab7-4162-bb2c-734db3a86951"],
+ ["ICT Support Engineer, klinika rehabilitacyjna","Bellikon",1,"EFZ; pierwsze doświadczenie; Office, sprzęt; dyżury","453aa044-a4a1-49ce-9cac-3aa9742d652e"],
+ ["IT Support Engineer, Aargau Verkehr","Aarau",1,"EFZ albo Quereinsteiger; Windows Server, AD, M365, PowerShell","71835043-01d7-4824-ae00-e3a6aa3934ba"],
+ ["IT System Engineer, Miasto Zurych","Zurych",0,"5+ lat; HF; ITIL, Hermes; serwery i bazy Microsoft","d5103a34-0984-4e62-90ca-136224c4b67d"],
+ ["IT System Engineer, Letec IT Solutions","Schaffhausen",0,"kilka lat; M365, AD, sieci, Wi-Fi, firewall; prawo jazdy B","552c496e-83e5-4ad0-991f-7703e42ef518"],
+ ["ICT Support Engineer, bank (przez univativ)","Lyss",1,"doświadczenie 1st/2nd; SCCM, Intune, AD, Entra, ITSM","eac6af7b-dbf7-4df8-a0f4-a2b04598a076"],
+ ["IT System Engineer, Dolder Hotel","Zurych",0,"sieci (Sophos, Cisco, Aruba), wirtualizacja, backup; dyżury","fa92b1fe-2108-47ee-bee3-47ede9943815"],
+ ["IT System Engineer, innotrixx","Bazylea",0,"3+ lata; serwery, sieci albo M365; dyżury","bea0dea3-91a3-45a7-b93e-c9860747fa61"],
+ ["IT Professional Services Engineer, Ro-ot Service","Bürglen TG",0,"kilka lat; Windows Server, M365, Azure, Intune, PowerShell; ISO 27001","16626af1-a0f7-48a5-97ab-7c8e1e0c7ee1"],
+ ["IT Onsite Support Specialist, RWM Schweiz","Altdorf",1,"2nd level, rollouty, ITIL mile widziany; wyjazdy, dyżury","e13c77c0-33d9-4899-be75-fd09e5467ce1"],
+ ["IT-Systems Engineer, Gmina Hünenberg","Hünenberg",0,"kilka lat; VMware, Veeam, Azure, Power Automate; niekaralność","bc0f3c96-2b90-443e-8af7-06a238fcf98c"],
+ ["IT System Engineer, swenex","Kriens",0,"3+ lata; Windows Server, M365, Azure, sieci i routing","6c940825-ed2f-41b8-a499-1ced7216e1bf"]
+];
+const TIPS=[
+ ["Laboratorium zamiast doświadczenia","Opisz w CV, co postawiłeś w domowym labie: domena, 20 użytkowników, GPO, Intune. To konkret, o który można zapytać na rozmowie."],
+ ["Niemiecki przy każdej okazji","Ucz się IT po niemiecku: kursy, fora, filmy. Dwa cele naraz."],
+ ["Najpierw firmy IT dla MŚP","Firmy jak SOWACOM obsługują wielu klientów, więc szybko uczą wszystkiego i chętniej przyjmują nowych."],
+ ["Nie czekaj na komplet","Kilka ogłoszeń mówi wprost: aplikuj, nawet jeśli nie spełniasz wszystkich punktów. Zacznij wysyłać CV w etapie 2."]
+];
+const ALL=S.flatMap(s=>s.it.map(i=>i[0]));
+let done={},db=null,last=null;
+const $=i=>document.getElementById(i);
+try{done=JSON.parse(localStorage.getItem("planIT")||"{}")}catch(e){}
+const tick='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+$("stages").innerHTML=S.map(s=>`<article class="stage"><div class="sh"><div><h2>${s.n}</h2><p class="when">${s.w}</p></div><span class="cnt" id="c-${s.id}"></span></div><div class="bar"><i id="b-${s.id}"></i></div><ul>${s.it.map(([id,t,d,tag])=>`<li><label><input type="checkbox" id="${id}" data-k="${id}"><span class="box">${tick}</span><span class="tx"><span class="t">${t}</span>${tag?`<span class="tag">${tag}</span>`:""}<span class="d">${d}</span></span></label></li>`).join("")}</ul></article>`).join("");
+$("skills").innerHTML=SK.map(([n,c,k])=>`<div class="row${k?" k":""}"><span>${n}</span><span class="b"><i style="width:${c/13*100}%"></i></span><b>${c}/13</b></div>`).join("");
+$("levels").innerHTML=[["Na start (ICT/IT Support)",5],["Dla doświadczonych (System Engineer)",8],["Wprost dopuszcza osoby z innej branży",3]].map(([n,c])=>`<div class="row"><span>${n}</span><span class="b"><i style="width:${c/13*100}%"></i></span><b>${c}</b></div>`).join("");
+$("ads").innerHTML=AD.map(([t,p,s,r,id],i)=>`<tr><td>${i+1}</td><td><a href="${J+id}">${t}</a></td><td>${p}</td><td class="lv${s?" s":""}">${s?"na start":"doświadczeni"}</td><td>${r}</td></tr>`).join("");
+$("tips").innerHTML=TIPS.map(([h,p])=>`<div class="tip"><h3>${h}</h3><p>${p}</p></div>`).join("");
+function paint(){
+ let n=0;
+ for(const s of S){const c=s.it.filter(i=>done[i[0]]).length;n+=c;$("c-"+s.id).textContent=c+"/"+s.it.length;$("b-"+s.id).style.width=c/s.it.length*100+"%"}
+ for(const k of ALL)$(k).checked=!!done[k];
+ const p=Math.round(n/ALL.length*100);$("pct").textContent=p+"%";$("tot").textContent=n+" z "+ALL.length+" zadań";$("tbar").style.width=p+"%";
+}
+function local(){try{localStorage.setItem("planIT",JSON.stringify(done))}catch(e){}}
+async function put(k,v){
+ if(v)done[k]=true;else delete done[k];local();paint();
+ if(db){try{v?await db.doc("progress/"+k).set({done:true}):await db.doc("progress/"+k).delete();$("save").textContent="Zapisano na Twoim koncie."}catch(e){$("save").textContent="Nie udało się zapisać na koncie; postęp jest w tej przeglądarce."}}
+}
+document.addEventListener("change",e=>{const k=e.target.dataset?.k;if(!k)return;last={[k]:!e.target.checked};$("undo").style.display="inline-block";put(k,e.target.checked)});
+$("undo").addEventListener("click",()=>{if(!last)return;for(const[k,v]of Object.entries(last))put(k,v);last=null;$("undo").style.display="none"});
+$("reset").addEventListener("click",()=>{const was=Object.keys(done);if(!was.length)return;last=Object.fromEntries(was.map(k=>[k,true]));$("undo").style.display="inline-block";for(const k of was)put(k,false)});
+addEventListener("claude:export",e=>e.detail.setRows("#stages",S.flatMap(s=>s.it.map(([id,t,d])=>({Etap:s.n,Zadanie:t,Opis:d.replace(/<[^>]+>/g,""),Zrobione:done[id]?"tak":"nie"})))));
+paint();
+(async()=>{
+ const c=await window.claude?.use?.("db").catch(()=>null);if(!c)return;db=c;
+ const to=setTimeout(()=>{$("save").textContent="Postęp zapisuje się w tej przeglądarce."},10000);
+ db.collection("progress").onSnapshot(q=>{clearTimeout(to);if(q.metadata?.fromCache&&!q.docs.length)return;const d={};for(const x of q.docs)if(ALL.includes(x.id))d[x.id]=true;done=d;local();paint();$("save").textContent="Postęp zapisuje się na Twoim koncie."},()=>{clearTimeout(to)});
+})();
+}
+</script>
+</body>
+</html>
